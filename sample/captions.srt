@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:05,000
+How does AI know which word comes next?
+
+2
+00:00:05,000 --> 00:00:10,000
+Imagine typing, I poured coffee into my...
+
+3
+00:00:10,000 --> 00:00:15,000
+A language model splits your text into pieces called tokens.
+
+4
+00:00:15,000 --> 00:00:20,000
+It uses context to score possible next tokens.
+
+5
+00:00:20,000 --> 00:00:25,000
+Cup might beat shoe. But add a messy accident...
+
+6
+00:00:25,000 --> 00:00:30,000
+Suddenly, shoe makes sense. Try changing just one clue.
+

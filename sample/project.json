@@ -1,0 +1,44 @@
+{"topic":"How AI predicts words","scenes":[
+  {
+    "start": 0,
+    "end": 5,
+    "title": "The next word",
+    "line": "How does AI know which word comes next?",
+    "art": "cup"
+  },
+  {
+    "start": 5,
+    "end": 10,
+    "title": "Finish the line",
+    "line": "Imagine typing, I poured coffee into my...",
+    "art": "fill"
+  },
+  {
+    "start": 10,
+    "end": 15,
+    "title": "Tiny pieces",
+    "line": "A language model splits your text into pieces called tokens.",
+    "art": "tokens"
+  },
+  {
+    "start": 15,
+    "end": 20,
+    "title": "Context counts",
+    "line": "It uses context to score possible next tokens.",
+    "art": "scores"
+  },
+  {
+    "start": 20,
+    "end": 25,
+    "title": "Plot twist",
+    "line": "Cup might beat shoe. But add a messy accident...",
+    "art": "spill"
+  },
+  {
+    "start": 25,
+    "end": 30,
+    "title": "One new clue",
+    "line": "Suddenly, shoe makes sense. Try changing just one clue.",
+    "art": "shoe"
+  }
+]}
